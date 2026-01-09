@@ -1,0 +1,39 @@
+import streamlit as st
+import pandas as pd
+import os
+
+# Load labels dataframe
+LABELS_FILE = "../data/labels.csv"
+DATA_DIR = "../data/images/"
+
+df = pd.read_csv(LABELS_FILE)
+
+st.title("Fashion Attribute Based Image Search")
+
+# Dropdowns to get user input for attributes
+color = st.selectbox("Select Color", options=["Any"] + sorted(df['color'].unique().tolist()))
+pattern = st.selectbox("Select Pattern", options=["Any"] + sorted(df['pattern'].unique().tolist()))
+texture = st.selectbox("Select Texture", options=["Any"] + sorted(df['texture'].unique().tolist()))
+label = st.selectbox("Select Label", options=["Any"] + sorted(df['label'].unique().tolist()))
+
+def filter_df(df, attr, val):
+    if val == "Any":
+        return df
+    else:
+        return df[df[attr] == val]
+
+# Apply filters
+filtered_df = filter_df(df, 'color', color)
+filtered_df = filter_df(filtered_df, 'pattern', pattern)
+filtered_df = filter_df(filtered_df, 'texture', texture)
+filtered_df = filter_df(filtered_df, 'label', label)
+
+st.write(f"Found {len(filtered_df)} images matching criteria.")
+
+# Display images
+for idx, row in filtered_df.iterrows():
+    img_path = os.path.join(DATA_DIR, row['image_name'])
+    if os.path.exists(img_path):
+        st.image(img_path, width=150, caption=row['image_name'])
+    else:
+        st.write(f"Image file not found: {row['image_name']}")

@@ -1,0 +1,2046 @@
+image_name,label,color,pattern,texture,other_attributes
+mts1.jpeg,label,Grey,polo,textured,halfsleeve
+mts2.jpg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+mts3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+mts4.jpg,men_t-shirt,olive,polo,textured,fullsleeve
+mst5.jpg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+mts6.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+mts7.jpg,men_t-shirt,black,round neck,textured,fullsleeve
+mts8.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+mts9.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+mts10.jpg,men_t-shirt,ash,high neck,cotton,fullsleeve
+p1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p2.jpeg,men-shirt,black,collar,popcorn,fullsleeve
+p3.jpeg,men-shirt,white,collar,popcorn,fullsleeve
+p4.jpg,men-shirt,brown,collar,popcorn,fullsleeve
+p5.jpeg,men-shirt,black,collar,popcorn,fullsleeve
+p6.jpeg,men-shirt,white,collar,popcorn,fullsleeve
+p7.jpg,men-shirt,olive,collar,popcorn,fullsleeve
+p8.jpg,men-shirt,green,collar,popcorn,fullsleeve
+p9.jpg,men-shirt,white,collar,popcorn,fullsleeve
+p10.jpg,men-shirt,black,collar,popcorn,fullsleeve
+pl1.jpeg,men-shirt,grey,cargo,Any,Any
+pl2.jpg,men pants,grey,cargo,Any,Any
+pl3.jpg,men pants,white,cargo,Any,Any
+pl4.jpg,men pants,cream,cargo,Any,Any
+pl5.jpeg,men pants,olive,cargo,Any,Any
+pl6.jpg,men pants,blue,baggy,Any,Any
+pl7.jpg,men pants,white,baggy,Any,Any
+pl8.jpg,men pants,blue,baggy,Any,Any
+pl9.jpeg,men pants,olive,baggy,Any,Any
+pl10.jpeg,men pants,brown,baggy,Any,Any
+s1.jpeg,men pants,peach,short,Any,sleeveless
+s2.jpeg,frock,black,short,Any,short hands
+s3.jpeg,frock,pink,short,Any,sleeveless
+s4.jpeg,frock,black,short,Any,sleeveless
+s5.jpg,frock,black,short,Any,full hands
+s7.jpg,frock,blue,long,Any,sleeveless
+s8.jpg,frock,black,long,Any,sleeveless
+s9.jpg,frock,orange,long,Any,full hands
+s10.jpg,frock,pink,long,Any,full hands
+s11.jpg,frock,white,long,Any,sleeveless
+s5.jpeg,frock,blue,long,Any,full hands
+l1.jpeg,frock,white,Any,Any,Any
+l2.jpeg,lehenga,cream,Any,Any,Any
+l3.jpg,lehenga,lavender,Any,Any,Any
+l4.jpg,lehenga,blue,Any,Any,Any
+l5.jpeg,lehenga,grey,Any,Any,Any
+l6.jpeg,lehenga,white,Any,Any,Any
+wt1.jpeg,lehenga,red,polo,Any,fullsleeve
+wt2.jpeg,women t-shirt,black,polo,Any,fullsleeve
+wt3.jpeg,women t-shirt,blue,zipper,Any,fullsleeve
+wt4.jpeg,women t-shirt,black,round neck,Any,fullsleeve
+wt5.jpg,women t-shirt,olive,Round neck,Any,fullsleeve
+wt6.jpg,women t-shirt,blue,Round neck,Any,fullsleeve
+ct1.jpeg,women t-shirt,pink,Round neck,cotton,croptop
+ct2.jpeg,women t-shirt,blue,Round neck,cotton,croptop
+ct3.jpeg,women t-shirt,white,Round neck,cotton,croptop
+ct4.jpeg,women t-shirt,olive,Round neck,cotton,croptop
+ct5.jpeg,women t-shirt,black,Round neck,cotton,croptop
+ct6.jpeg,women t-shirt,brown,Round neck,cotton,croptop
+ct7.jpeg,women t-shirt,white,Round neck,cotton,croptop
+t1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+t2.jpeg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+t3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+t1.jpeg,men_t-shirt,olive,polo,textured,fullsleeve
+t2.jpeg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+t3.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+t1.jpeg,men_t-shirt,black,round neck,textured,fullsleeve
+t2.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+t3.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+t1.jpeg,men_t-shirt,ash,high neck,cotton,fullsleeve
+t2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,green,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,grey,cargo,Any,Any
+1.jpeg,men_t-shirt,grey,cargo,Any,Any
+2.jpeg,men_t-shirt,white,cargo,Any,Any
+3.jpg,men_t-shirt,cream,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,olive,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,peach,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,pink,short,Any,sleeveless
+3.jpg,men_t-shirt,black,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,black,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,orange,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,cream,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,lavender,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,grey,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,red,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,olive,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,pink,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+3.jpg,men_t-shirt,white,baggy,Any,Any
+4.jpeg,men_t-shirt,olive,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,brown,short,Any,sleeveless
+3.jpg,men_t-shirt,white,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+3.jpg,men_t-shirt,blue,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,orange,Any,Any,Any
+2.jpeg,men_t-shirt,pink,Any,Any,Any
+1.jpeg,men_t-shirt,white,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,cream,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,lavender,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,grey,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,red,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+3.jpg,men_t-shirt,olive,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,pink,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+3.jpg,men_t-shirt,white,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,olive,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,brown,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,white,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,orange,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,cargo,Any,Any
+1.jpeg,men_t-shirt,white,cargo,Any,Any
+2.jpeg,men_t-shirt,blue,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,cream,cargo,Any,Any
+1.jpeg,men_t-shirt,lavender,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,grey,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,red,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,blue,short,Any,short hands
+2.jpeg,men_t-shirt,black,short,Any,sleeveless
+3.jpg,men_t-shirt,olive,short,Any,sleeveless
+4.jpeg,men_t-shirt,blue,short,Any,full hands
+1.jpeg,men_t-shirt,pink,long,Any,sleeveless
+2.jpeg,men_t-shirt,blue,long,Any,sleeveless
+1.jpeg,men_t-shirt,white,long,Any,full hands
+2.jpeg,men_t-shirt,olive,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,brown,long,Any,full hands
+1.jpeg,men_t-shirt,white,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,Grey,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,black,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,brown,cargo,Any,Any
+1.jpeg,men_t-shirt,ash,baggy,Any,Any
+2.jpeg,men_t-shirt,brown,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,white,short,Any,short hands
+pw1.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw2.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw3.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw4.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw5.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw6.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw7.jpeg,women t-shirt,ash,polo,silk,halfsleeve
+pw8.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw9.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw11.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw12.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw13.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw15.jpeg,women t-shirt,olive,polo,silk,halfsleeve
+pw16.jpeg,women t-shirt,green,polo,silk,halfsleeve
+pw17.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,black,polo,silk,halfsleeve
+mts1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+mts2.jpg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+mts3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+mts4.jpg,men_t-shirt,olive,polo,textured,fullsleeve
+mst5.jpg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+mts6.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+mts7.jpg,men_t-shirt,black,round neck,textured,fullsleeve
+mts8.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+mts9.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+mts10.jpg,men_t-shirt,ash,high neck,cotton,fullsleeve
+p1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p3.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p4.jpg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p5.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p6.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p7.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+p8.jpg,men_t-shirt,green,collar,popcorn,fullsleeve
+p9.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+p10.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+pl1.jpeg,men_t-shirt,grey,cargo,Any,Any
+pl2.jpg,men_t-shirt,grey,cargo,Any,Any
+pl3.jpg,men_t-shirt,white,cargo,Any,Any
+pl4.jpg,men_t-shirt,cream,cargo,Any,Any
+pl5.jpeg,men_t-shirt,olive,cargo,Any,Any
+pl6.jpg,men_t-shirt,blue,baggy,Any,Any
+pl7.jpg,men_t-shirt,white,baggy,Any,Any
+pl8.jpg,men_t-shirt,blue,baggy,Any,Any
+pl9.jpeg,men_t-shirt,olive,baggy,Any,Any
+pl10.jpeg,men_t-shirt,brown,baggy,Any,Any
+s1.jpeg,men_t-shirt,peach,short,Any,sleeveless
+s2.jpeg,men_t-shirt,black,short,Any,short hands
+s3.jpeg,men_t-shirt,pink,short,Any,sleeveless
+s4.jpeg,men_t-shirt,black,short,Any,sleeveless
+s5.jpg,men_t-shirt,black,short,Any,full hands
+s7.jpg,men_t-shirt,blue,long,Any,sleeveless
+s8.jpg,men_t-shirt,black,long,Any,sleeveless
+s9.jpg,men_t-shirt,orange,long,Any,full hands
+s10.jpg,men_t-shirt,pink,long,Any,full hands
+s11.jpg,men_t-shirt,white,long,Any,sleeveless
+s5.jpeg,men_t-shirt,blue,long,Any,full hands
+l1.jpeg,men_t-shirt,white,Any,Any,Any
+l2.jpeg,men_t-shirt,cream,Any,Any,Any
+l3.jpg,men_t-shirt,lavender,Any,Any,Any
+l4.jpg,men_t-shirt,blue,Any,Any,Any
+l5.jpeg,men_t-shirt,grey,Any,Any,Any
+l6.jpeg,men_t-shirt,white,Any,Any,Any
+wt1.jpeg,men_t-shirt,red,polo,Any,fullsleeve
+wt2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+wt3.jpeg,men_t-shirt,blue,zipper,Any,fullsleeve
+wt4.jpeg,men_t-shirt,black,round neck,Any,fullsleeve
+wt5.jpg,men_t-shirt,olive,Round neck,Any,fullsleeve
+wt6.jpg,men_t-shirt,blue,Round neck,Any,fullsleeve
+ct1.jpeg,men_t-shirt,pink,Round neck,cotton,croptop
+ct2.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+ct3.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+ct4.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+ct5.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+ct6.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+ct7.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+t1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+t2.jpeg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+t3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+t1.jpeg,men_t-shirt,olive,polo,textured,fullsleeve
+t2.jpeg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+t3.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+t1.jpeg,men_t-shirt,black,round neck,textured,fullsleeve
+t2.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+t3.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+t1.jpeg,men_t-shirt,ash,high neck,cotton,fullsleeve
+t2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,green,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,grey,cargo,Any,Any
+1.jpeg,men_t-shirt,grey,cargo,Any,Any
+2.jpeg,men_t-shirt,white,cargo,Any,Any
+3.jpg,men_t-shirt,cream,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,olive,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,peach,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,pink,short,Any,sleeveless
+3.jpg,men_t-shirt,black,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,black,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,orange,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,cream,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,lavender,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,grey,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,red,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,olive,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,pink,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+3.jpg,men_t-shirt,white,baggy,Any,Any
+4.jpeg,men_t-shirt,olive,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,brown,short,Any,sleeveless
+3.jpg,men_t-shirt,white,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+3.jpg,men_t-shirt,blue,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,orange,Any,Any,Any
+2.jpeg,men_t-shirt,pink,Any,Any,Any
+1.jpeg,men_t-shirt,white,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,cream,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,lavender,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,grey,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,red,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+3.jpg,men_t-shirt,olive,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,pink,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+3.jpg,men_t-shirt,white,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,olive,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,brown,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,white,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,orange,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,cargo,Any,Any
+1.jpeg,men_t-shirt,white,cargo,Any,Any
+2.jpeg,men_t-shirt,blue,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,cream,cargo,Any,Any
+1.jpeg,men_t-shirt,lavender,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,grey,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,red,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,blue,short,Any,short hands
+2.jpeg,men_t-shirt,black,short,Any,sleeveless
+3.jpg,men_t-shirt,olive,short,Any,sleeveless
+4.jpeg,men_t-shirt,blue,short,Any,full hands
+1.jpeg,men_t-shirt,pink,long,Any,sleeveless
+2.jpeg,men_t-shirt,blue,long,Any,sleeveless
+1.jpeg,men_t-shirt,white,long,Any,full hands
+2.jpeg,men_t-shirt,olive,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,brown,long,Any,full hands
+1.jpeg,men_t-shirt,white,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,Grey,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,black,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,brown,cargo,Any,Any
+1.jpeg,men_t-shirt,ash,baggy,Any,Any
+2.jpeg,men_t-shirt,brown,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,white,short,Any,short hands
+pw1.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw2.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw3.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw4.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw5.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw6.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw7.jpeg,women t-shirt,ash,polo,silk,halfsleeve
+pw8.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw9.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw11.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw12.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw13.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw15.jpeg,women t-shirt,olive,polo,silk,halfsleeve
+pw16.jpeg,women t-shirt,green,polo,silk,halfsleeve
+pw17.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,black,polo,silk,halfsleeve
+mts1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+mts2.jpg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+mts3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+mts4.jpg,men_t-shirt,olive,polo,textured,fullsleeve
+mst5.jpg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+mts6.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+mts7.jpg,men_t-shirt,black,round neck,textured,fullsleeve
+mts8.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+mts9.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+mts10.jpg,men_t-shirt,ash,high neck,cotton,fullsleeve
+p1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p3.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p4.jpg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p5.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p6.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p7.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+p8.jpg,men_t-shirt,green,collar,popcorn,fullsleeve
+p9.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+p10.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+pl1.jpeg,men_t-shirt,grey,cargo,Any,Any
+pl2.jpg,men_t-shirt,grey,cargo,Any,Any
+pl3.jpg,men_t-shirt,white,cargo,Any,Any
+pl4.jpg,men_t-shirt,cream,cargo,Any,Any
+pl5.jpeg,men_t-shirt,olive,cargo,Any,Any
+pl6.jpg,men_t-shirt,blue,baggy,Any,Any
+pl7.jpg,men_t-shirt,white,baggy,Any,Any
+pl8.jpg,men_t-shirt,blue,baggy,Any,Any
+pl9.jpeg,men_t-shirt,olive,baggy,Any,Any
+pl10.jpeg,men_t-shirt,brown,baggy,Any,Any
+s1.jpeg,men_t-shirt,peach,short,Any,sleeveless
+s2.jpeg,men_t-shirt,black,short,Any,short hands
+s3.jpeg,men_t-shirt,pink,short,Any,sleeveless
+s4.jpeg,men_t-shirt,black,short,Any,sleeveless
+s5.jpg,men_t-shirt,black,short,Any,full hands
+s7.jpg,men_t-shirt,blue,long,Any,sleeveless
+s8.jpg,men_t-shirt,black,long,Any,sleeveless
+s9.jpg,men_t-shirt,orange,long,Any,full hands
+s10.jpg,men_t-shirt,pink,long,Any,full hands
+s11.jpg,men_t-shirt,white,long,Any,sleeveless
+s5.jpeg,men_t-shirt,blue,long,Any,full hands
+l1.jpeg,men_t-shirt,white,Any,Any,Any
+l2.jpeg,men_t-shirt,cream,Any,Any,Any
+l3.jpg,men_t-shirt,lavender,Any,Any,Any
+l4.jpg,men_t-shirt,blue,Any,Any,Any
+l5.jpeg,men_t-shirt,grey,Any,Any,Any
+l6.jpeg,men_t-shirt,white,Any,Any,Any
+wt1.jpeg,men_t-shirt,red,polo,Any,fullsleeve
+wt2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+wt3.jpeg,men_t-shirt,blue,zipper,Any,fullsleeve
+wt4.jpeg,men_t-shirt,black,round neck,Any,fullsleeve
+wt5.jpg,men_t-shirt,olive,Round neck,Any,fullsleeve
+wt6.jpg,men_t-shirt,blue,Round neck,Any,fullsleeve
+ct1.jpeg,men_t-shirt,pink,Round neck,cotton,croptop
+ct2.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+ct3.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+ct4.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+ct5.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+ct6.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+ct7.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+t1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+t2.jpeg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+t3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+t1.jpeg,men_t-shirt,olive,polo,textured,fullsleeve
+t2.jpeg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+t3.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+t1.jpeg,men_t-shirt,black,round neck,textured,fullsleeve
+t2.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+t3.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+t1.jpeg,men_t-shirt,ash,high neck,cotton,fullsleeve
+t2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,green,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,grey,cargo,Any,Any
+1.jpeg,men_t-shirt,grey,cargo,Any,Any
+2.jpeg,men_t-shirt,white,cargo,Any,Any
+3.jpg,men_t-shirt,cream,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,olive,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,peach,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,pink,short,Any,sleeveless
+3.jpg,men_t-shirt,black,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,black,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,orange,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,cream,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,lavender,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,grey,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,red,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,olive,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,pink,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+3.jpg,men_t-shirt,white,baggy,Any,Any
+4.jpeg,men_t-shirt,olive,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,brown,short,Any,sleeveless
+3.jpg,men_t-shirt,white,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+3.jpg,men_t-shirt,blue,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,orange,Any,Any,Any
+2.jpeg,men_t-shirt,pink,Any,Any,Any
+1.jpeg,men_t-shirt,white,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,cream,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,lavender,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,grey,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,red,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+3.jpg,men_t-shirt,olive,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,pink,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+3.jpg,men_t-shirt,white,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,olive,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,brown,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,white,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,orange,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,cargo,Any,Any
+1.jpeg,men_t-shirt,white,cargo,Any,Any
+2.jpeg,men_t-shirt,blue,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,cream,cargo,Any,Any
+1.jpeg,men_t-shirt,lavender,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,grey,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,red,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,blue,short,Any,short hands
+2.jpeg,men_t-shirt,black,short,Any,sleeveless
+3.jpg,men_t-shirt,olive,short,Any,sleeveless
+4.jpeg,men_t-shirt,blue,short,Any,full hands
+1.jpeg,men_t-shirt,pink,long,Any,sleeveless
+2.jpeg,men_t-shirt,blue,long,Any,sleeveless
+1.jpeg,men_t-shirt,white,long,Any,full hands
+2.jpeg,men_t-shirt,olive,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,brown,long,Any,full hands
+1.jpeg,men_t-shirt,white,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,Grey,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,black,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,brown,cargo,Any,Any
+1.jpeg,men_t-shirt,ash,baggy,Any,Any
+2.jpeg,men_t-shirt,brown,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,white,short,Any,short hands
+pw1.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw2.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw3.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw4.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw5.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw6.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw7.jpeg,women t-shirt,ash,polo,silk,halfsleeve
+pw8.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw9.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw11.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw12.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw13.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw15.jpeg,women t-shirt,olive,polo,silk,halfsleeve
+pw16.jpeg,women t-shirt,green,polo,silk,halfsleeve
+pw17.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,black,polo,silk,halfsleeve
+mts1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+mts2.jpg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+mts3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+mts4.jpg,men_t-shirt,olive,polo,textured,fullsleeve
+mst5.jpg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+mts6.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+mts7.jpg,men_t-shirt,black,round neck,textured,fullsleeve
+mts8.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+mts9.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+mts10.jpg,men_t-shirt,ash,high neck,cotton,fullsleeve
+p1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p3.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p4.jpg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p5.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p6.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p7.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+p8.jpg,men_t-shirt,green,collar,popcorn,fullsleeve
+p9.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+p10.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+pl1.jpeg,men_t-shirt,grey,cargo,Any,Any
+pl2.jpg,men_t-shirt,grey,cargo,Any,Any
+pl3.jpg,men_t-shirt,white,cargo,Any,Any
+pl4.jpg,men_t-shirt,cream,cargo,Any,Any
+pl5.jpeg,men_t-shirt,olive,cargo,Any,Any
+pl6.jpg,men_t-shirt,blue,baggy,Any,Any
+pl7.jpg,men_t-shirt,white,baggy,Any,Any
+pl8.jpg,men_t-shirt,blue,baggy,Any,Any
+pl9.jpeg,men_t-shirt,olive,baggy,Any,Any
+pl10.jpeg,men_t-shirt,brown,baggy,Any,Any
+s1.jpeg,men_t-shirt,peach,short,Any,sleeveless
+s2.jpeg,men_t-shirt,black,short,Any,short hands
+s3.jpeg,men_t-shirt,pink,short,Any,sleeveless
+s4.jpeg,men_t-shirt,black,short,Any,sleeveless
+s5.jpg,men_t-shirt,black,short,Any,full hands
+s7.jpg,men_t-shirt,blue,long,Any,sleeveless
+s8.jpg,men_t-shirt,black,long,Any,sleeveless
+s9.jpg,men_t-shirt,orange,long,Any,full hands
+s10.jpg,men_t-shirt,pink,long,Any,full hands
+s11.jpg,men_t-shirt,white,long,Any,sleeveless
+s5.jpeg,men_t-shirt,blue,long,Any,full hands
+l1.jpeg,men_t-shirt,white,Any,Any,Any
+l2.jpeg,men_t-shirt,cream,Any,Any,Any
+l3.jpg,men_t-shirt,lavender,Any,Any,Any
+l4.jpg,men_t-shirt,blue,Any,Any,Any
+l5.jpeg,men_t-shirt,grey,Any,Any,Any
+l6.jpeg,men_t-shirt,white,Any,Any,Any
+wt1.jpeg,men_t-shirt,red,polo,Any,fullsleeve
+wt2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+wt3.jpeg,men_t-shirt,blue,zipper,Any,fullsleeve
+wt4.jpeg,men_t-shirt,black,round neck,Any,fullsleeve
+wt5.jpg,men_t-shirt,olive,Round neck,Any,fullsleeve
+wt6.jpg,men_t-shirt,blue,Round neck,Any,fullsleeve
+ct1.jpeg,men_t-shirt,pink,Round neck,cotton,croptop
+ct2.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+ct3.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+ct4.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+ct5.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+ct6.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+ct7.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+t1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+t2.jpeg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+t3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+t1.jpeg,men_t-shirt,olive,polo,textured,fullsleeve
+t2.jpeg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+t3.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+t1.jpeg,men_t-shirt,black,round neck,textured,fullsleeve
+t2.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+t3.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+t1.jpeg,men_t-shirt,ash,high neck,cotton,fullsleeve
+t2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,green,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,grey,cargo,Any,Any
+1.jpeg,men_t-shirt,grey,cargo,Any,Any
+2.jpeg,men_t-shirt,white,cargo,Any,Any
+3.jpg,men_t-shirt,cream,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,olive,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,peach,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,pink,short,Any,sleeveless
+3.jpg,men_t-shirt,black,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,black,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,orange,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,cream,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,lavender,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,grey,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,red,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,olive,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,pink,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+3.jpg,men_t-shirt,white,baggy,Any,Any
+4.jpeg,men_t-shirt,olive,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,brown,short,Any,sleeveless
+3.jpg,men_t-shirt,white,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+3.jpg,men_t-shirt,blue,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,orange,Any,Any,Any
+2.jpeg,men_t-shirt,pink,Any,Any,Any
+1.jpeg,men_t-shirt,white,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,cream,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,lavender,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,grey,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,red,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+3.jpg,men_t-shirt,olive,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,pink,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+3.jpg,men_t-shirt,white,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,olive,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,brown,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,white,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,orange,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,cargo,Any,Any
+1.jpeg,men_t-shirt,white,cargo,Any,Any
+2.jpeg,men_t-shirt,blue,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,cream,cargo,Any,Any
+1.jpeg,men_t-shirt,lavender,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,grey,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,red,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,blue,short,Any,short hands
+2.jpeg,men_t-shirt,black,short,Any,sleeveless
+3.jpg,men_t-shirt,olive,short,Any,sleeveless
+4.jpeg,men_t-shirt,blue,short,Any,full hands
+1.jpeg,men_t-shirt,pink,long,Any,sleeveless
+2.jpeg,men_t-shirt,blue,long,Any,sleeveless
+1.jpeg,men_t-shirt,white,long,Any,full hands
+2.jpeg,men_t-shirt,olive,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,brown,long,Any,full hands
+1.jpeg,men_t-shirt,white,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,Grey,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,black,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,brown,cargo,Any,Any
+1.jpeg,men_t-shirt,ash,baggy,Any,Any
+2.jpeg,men_t-shirt,brown,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,white,short,Any,short hands
+pw1.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw2.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw3.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw4.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw5.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw6.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw7.jpeg,women t-shirt,ash,polo,silk,halfsleeve
+pw8.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw9.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw11.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw12.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw13.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw15.jpeg,women t-shirt,olive,polo,silk,halfsleeve
+pw16.jpeg,women t-shirt,green,polo,silk,halfsleeve
+pw17.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,black,polo,silk,halfsleeve
+mts1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+mts2.jpg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+mts3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+mts4.jpg,men_t-shirt,olive,polo,textured,fullsleeve
+mst5.jpg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+mts6.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+mts7.jpg,men_t-shirt,black,round neck,textured,fullsleeve
+mts8.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+mts9.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+mts10.jpg,men_t-shirt,ash,high neck,cotton,fullsleeve
+p1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p3.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p4.jpg,men_t-shirt,brown,collar,popcorn,fullsleeve
+p5.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+p6.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+p7.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+p8.jpg,men_t-shirt,green,collar,popcorn,fullsleeve
+p9.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+p10.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+pl1.jpeg,men_t-shirt,grey,cargo,Any,Any
+pl2.jpg,men_t-shirt,grey,cargo,Any,Any
+pl3.jpg,men_t-shirt,white,cargo,Any,Any
+pl4.jpg,men_t-shirt,cream,cargo,Any,Any
+pl5.jpeg,men_t-shirt,olive,cargo,Any,Any
+pl6.jpg,men_t-shirt,blue,baggy,Any,Any
+pl7.jpg,men_t-shirt,white,baggy,Any,Any
+pl8.jpg,men_t-shirt,blue,baggy,Any,Any
+pl9.jpeg,men_t-shirt,olive,baggy,Any,Any
+pl10.jpeg,men_t-shirt,brown,baggy,Any,Any
+s1.jpeg,men_t-shirt,peach,short,Any,sleeveless
+s2.jpeg,men_t-shirt,black,short,Any,short hands
+s3.jpeg,men_t-shirt,pink,short,Any,sleeveless
+s4.jpeg,men_t-shirt,black,short,Any,sleeveless
+s5.jpg,men_t-shirt,black,short,Any,full hands
+s7.jpg,men_t-shirt,blue,long,Any,sleeveless
+s8.jpg,men_t-shirt,black,long,Any,sleeveless
+s9.jpg,men_t-shirt,orange,long,Any,full hands
+s10.jpg,men_t-shirt,pink,long,Any,full hands
+s11.jpg,men_t-shirt,white,long,Any,sleeveless
+s5.jpeg,men_t-shirt,blue,long,Any,full hands
+l1.jpeg,men_t-shirt,white,Any,Any,Any
+l2.jpeg,men_t-shirt,cream,Any,Any,Any
+l3.jpg,men_t-shirt,lavender,Any,Any,Any
+l4.jpg,men_t-shirt,blue,Any,Any,Any
+l5.jpeg,men_t-shirt,grey,Any,Any,Any
+l6.jpeg,men_t-shirt,white,Any,Any,Any
+wt1.jpeg,men_t-shirt,red,polo,Any,fullsleeve
+wt2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+wt3.jpeg,men_t-shirt,blue,zipper,Any,fullsleeve
+wt4.jpeg,men_t-shirt,black,round neck,Any,fullsleeve
+wt5.jpg,men_t-shirt,olive,Round neck,Any,fullsleeve
+wt6.jpg,men_t-shirt,blue,Round neck,Any,fullsleeve
+ct1.jpeg,men_t-shirt,pink,Round neck,cotton,croptop
+ct2.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+ct3.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+ct4.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+ct5.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+ct6.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+ct7.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+t1.jpeg,men_t-shirt,Grey,polo,textured,halfsleeve
+t2.jpeg,men_t-shirt,white,polo,textured,"halfsleeve,zipper"
+t3.jpeg,men_t-shirt,black,polo,textured,halfsleeve
+t1.jpeg,men_t-shirt,olive,polo,textured,fullsleeve
+t2.jpeg,men_t-shirt,black,polo,cotton,"fullsleeve,zipper"
+t3.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+t1.jpeg,men_t-shirt,black,round neck,textured,fullsleeve
+t2.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+t3.jpeg,men_t-shirt,brown,round neck,textured,halfsleeve
+t1.jpeg,men_t-shirt,ash,high neck,cotton,fullsleeve
+t2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+t1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+t2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+t3.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,green,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,grey,cargo,Any,Any
+1.jpeg,men_t-shirt,grey,cargo,Any,Any
+2.jpeg,men_t-shirt,white,cargo,Any,Any
+3.jpg,men_t-shirt,cream,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,blue,baggy,Any,Any
+2.jpeg,men_t-shirt,olive,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,peach,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,pink,short,Any,sleeveless
+3.jpg,men_t-shirt,black,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,black,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,orange,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,white,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,cream,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,lavender,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,grey,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,red,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,olive,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,pink,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+3.jpg,men_t-shirt,white,baggy,Any,Any
+4.jpeg,men_t-shirt,olive,short,Any,sleeveless
+1.jpeg,men_t-shirt,black,short,Any,short hands
+2.jpeg,men_t-shirt,brown,short,Any,sleeveless
+3.jpg,men_t-shirt,white,short,Any,sleeveless
+4.jpeg,men_t-shirt,Grey,short,Any,full hands
+1.jpeg,men_t-shirt,white,long,Any,sleeveless
+2.jpeg,men_t-shirt,black,long,Any,sleeveless
+1.jpeg,men_t-shirt,olive,long,Any,full hands
+2.jpeg,men_t-shirt,black,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,black,long,Any,full hands
+1.jpeg,men_t-shirt,blue,Any,Any,Any
+2.jpeg,men_t-shirt,brown,Any,Any,Any
+3.jpg,men_t-shirt,ash,Any,Any,Any
+4.jpeg,men_t-shirt,brown,Any,Any,Any
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,white,Any,Any,Any
+1.jpeg,men_t-shirt,brown,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,olive,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,green,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,white,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,grey,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,cream,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,blue,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,blue,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,olive,polo,textured,halfsleeve
+3.jpg,men_t-shirt,brown,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,peach,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,pink,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,black,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+3.jpg,men_t-shirt,blue,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,orange,Any,Any,Any
+2.jpeg,men_t-shirt,pink,Any,Any,Any
+1.jpeg,men_t-shirt,white,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,polo,Any,fullsleeve
+3.jpg,men_t-shirt,white,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,cream,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,lavender,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,blue,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,grey,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,red,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,blue,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+3.jpg,men_t-shirt,olive,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,pink,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,blue,polo,textured,halfsleeve
+3.jpg,men_t-shirt,white,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,olive,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,black,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,brown,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,white,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,Grey,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,white,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,ash,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,white,cargo,Any,Any
+1.jpeg,men_t-shirt,brown,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,olive,cargo,Any,Any
+1.jpeg,men_t-shirt,green,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,grey,baggy,Any,Any
+3.jpg,men_t-shirt,grey,baggy,Any,Any
+4.jpeg,men_t-shirt,white,short,Any,sleeveless
+1.jpeg,men_t-shirt,cream,short,Any,short hands
+2.jpeg,men_t-shirt,olive,short,Any,sleeveless
+3.jpg,men_t-shirt,blue,short,Any,sleeveless
+4.jpeg,men_t-shirt,white,short,Any,full hands
+1.jpeg,men_t-shirt,blue,long,Any,sleeveless
+2.jpeg,men_t-shirt,olive,long,Any,sleeveless
+1.jpeg,men_t-shirt,brown,long,Any,full hands
+2.jpeg,men_t-shirt,peach,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,pink,long,Any,full hands
+1.jpeg,men_t-shirt,black,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,blue,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,orange,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,cargo,Any,Any
+1.jpeg,men_t-shirt,white,cargo,Any,Any
+2.jpeg,men_t-shirt,blue,cargo,Any,Any
+3.jpg,men_t-shirt,white,cargo,Any,Any
+4.jpeg,men_t-shirt,cream,cargo,Any,Any
+1.jpeg,men_t-shirt,lavender,baggy,Any,Any
+2.jpeg,men_t-shirt,blue,baggy,Any,Any
+1.jpeg,men_t-shirt,grey,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,red,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,blue,short,Any,short hands
+2.jpeg,men_t-shirt,black,short,Any,sleeveless
+3.jpg,men_t-shirt,olive,short,Any,sleeveless
+4.jpeg,men_t-shirt,blue,short,Any,full hands
+1.jpeg,men_t-shirt,pink,long,Any,sleeveless
+2.jpeg,men_t-shirt,blue,long,Any,sleeveless
+1.jpeg,men_t-shirt,white,long,Any,full hands
+2.jpeg,men_t-shirt,olive,long,Any,full hands
+3.jpg,men_t-shirt,black,long,Any,sleeveless
+4.jpeg,men_t-shirt,brown,long,Any,full hands
+1.jpeg,men_t-shirt,white,Any,Any,Any
+2.jpeg,men_t-shirt,Grey,Any,Any,Any
+3.jpg,men_t-shirt,white,Any,Any,Any
+4.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,olive,Any,Any,Any
+2.jpeg,men_t-shirt,black,Any,Any,Any
+1.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+2.jpeg,men_t-shirt,black,polo,Any,fullsleeve
+3.jpg,men_t-shirt,blue,zipper,Any,fullsleeve
+4.jpeg,men_t-shirt,brown,round neck,Any,fullsleeve
+1.jpeg,men_t-shirt,ash,Round neck,Any,fullsleeve
+2.jpeg,men_t-shirt,brown,Round neck,Any,fullsleeve
+3.jpg,men_t-shirt,black,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,brown,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,black,Round neck,cotton,croptop
+1.jpeg,men_t-shirt,white,Round neck,cotton,croptop
+2.jpeg,men_t-shirt,olive,Round neck,cotton,croptop
+3.jpg,men_t-shirt,green,Round neck,cotton,croptop
+4.jpeg,men_t-shirt,white,polo,textured,halfsleeve
+1.jpeg,men_t-shirt,black,polo,textured,"halfsleeve,zipper"
+2.jpeg,men_t-shirt,grey,polo,textured,halfsleeve
+3.jpg,men_t-shirt,grey,polo,textured,fullsleeve
+4.jpeg,men_t-shirt,white,polo,cotton,"fullsleeve,zipper"
+1.jpeg,men_t-shirt,cream,round neck,cotton,halfsleeve
+2.jpeg,men_t-shirt,olive,round neck,textured,fullsleeve
+1.jpeg,men_t-shirt,blue,round neck,cotton,halseeve
+2.jpeg,men_t-shirt,white,round neck,textured,halfsleeve
+3.jpg,men_t-shirt,blue,high neck,cotton,fullsleeve
+4.jpeg,men_t-shirt,olive,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,brown,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,peach,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,black,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,pink,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,Grey,collar,popcorn,fullsleeve
+1.jpeg,men_t-shirt,white,collar,popcorn,fullsleeve
+2.jpeg,men_t-shirt,black,collar,popcorn,fullsleeve
+3.jpg,men_t-shirt,olive,collar,popcorn,fullsleeve
+4.jpeg,men_t-shirt,black,cargo,Any,Any
+1.jpeg,men_t-shirt,black,cargo,Any,Any
+2.jpeg,men_t-shirt,black,cargo,Any,Any
+3.jpg,men_t-shirt,blue,cargo,Any,Any
+4.jpeg,men_t-shirt,brown,cargo,Any,Any
+1.jpeg,men_t-shirt,ash,baggy,Any,Any
+2.jpeg,men_t-shirt,brown,baggy,Any,Any
+1.jpeg,men_t-shirt,black,baggy,Any,Any
+2.jpeg,men_t-shirt,white,baggy,Any,Any
+3.jpg,men_t-shirt,brown,baggy,Any,Any
+4.jpeg,men_t-shirt,black,short,Any,sleeveless
+1.jpeg,men_t-shirt,white,short,Any,short hands
+pw1.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw2.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw3.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw4.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw5.jpeg,women t-shirt,blue,polo,silk,halfsleeve
+pw6.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw7.jpeg,women t-shirt,ash,polo,silk,halfsleeve
+pw8.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw9.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw11.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw12.jpeg,women t-shirt,brown,polo,silk,halfsleeve
+pw13.jpeg,women t-shirt,black,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw15.jpeg,women t-shirt,olive,polo,silk,halfsleeve
+pw16.jpeg,women t-shirt,green,polo,silk,halfsleeve
+pw17.jpeg,women t-shirt,white,polo,silk,halfsleeve
+pw14.jpeg,women t-shirt,black,polo,silk,halfsleeve
