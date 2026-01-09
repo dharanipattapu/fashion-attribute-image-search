@@ -50,4 +50,26 @@ The system extracts and combines multiple visual features:
 ---
 
 ## 📂 Project Structure
-
+fashion-attribute-image-search/
+│
+├── app/
+│ └── app.py # Streamlit web application
+│
+├── data/
+│ ├── images/ # Fashion images
+│ └── labels.csv # Image attributes and labels
+│
+├── utils/
+│ └── feature_utils.py # Feature extraction functions
+│
+├── scripts/
+│ ├── extract_features.py # Feature extraction script
+│ ├── train_model.py # Model training script
+│ └── recommend.py # Image recommendation script
+│
+├── output/
+│ ├── feature_vectors.npy # Extracted feature vectors
+│ └── model.pkl # Trained ML model
+│
+├── requirements.txt
+└── README.md
